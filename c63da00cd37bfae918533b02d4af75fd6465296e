@@ -1,0 +1,6 @@
+{
+  "owner": "platform-team",
+  "tier": "2",
+  "compliance": "pci",
+  "languages": ["Javascript", "Typescript"]
+}
